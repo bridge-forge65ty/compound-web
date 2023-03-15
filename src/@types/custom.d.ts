@@ -19,3 +19,5 @@ declare module "*.svg" {
     React.SVGAttributes<SVGElement>
   >;
 }
+
+declare module "*.module.css";
