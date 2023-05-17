@@ -37,6 +37,7 @@ limitations under the License.
 .checkbox-ui {
   pointer-events: none;
   width: var(--size);
+  box-sizing: border-box;
   aspect-ratio: 1 / 1;
   border-radius: 4px; /* TODO: Ought to be a token */
   border: 1px solid;
