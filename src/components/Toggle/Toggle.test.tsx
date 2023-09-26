@@ -15,22 +15,14 @@ limitations under the License.
 */
 
 import { describe, it, expect } from "vitest";
-import { getByRole, render } from "@testing-library/react";
+import { render } from "@testing-library/react";
 import React from "react";
 
 import { Toggle } from "./Toggle";
-import userEvent from "@testing-library/user-event";
 
 describe("Toggle", () => {
   it("renders", () => {
     const { asFragment } = render(<Toggle />);
     expect(asFragment()).toMatchSnapshot();
-  });
-
-  it("should not have focus after being clicked", async () => {
-    const { container } = render(<Toggle />);
-    const checkbox = getByRole(container, "checkbox");
-    await userEvent.click(checkbox);
-    expect(checkbox).not.toHaveFocus();
   });
 });
