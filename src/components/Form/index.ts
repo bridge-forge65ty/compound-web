@@ -14,15 +14,20 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-/**
- * Extends Radix UI forms
- * https://www.radix-ui.com/docs/primitives/components/form
- */
+export {
+  ActionControl,
+  ActionInput,
+  PasswordControl,
+  PasswordInput,
+  TextControl,
+  TextInput,
+  MFAControl,
+  MFAInput,
+} from "./Controls";
 
 export { Root } from "./Root";
 export { Field } from "./Field";
 export { Label } from "./Label";
-export { Control } from "./Control";
 export { Message } from "./Message";
 export { ValidityState } from "@radix-ui/react-form";
 export { Submit } from "./Submit";
