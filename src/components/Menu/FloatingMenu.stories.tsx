@@ -26,7 +26,7 @@ import { MenuItem } from "../MenuItem/MenuItem";
 import { MenuDivider } from "../MenuItem/MenuDivider";
 
 export default {
-  title: "FloatingMenu",
+  title: "Menu/FloatingMenu",
   component: FloatingMenuComponent,
   argTypes: {},
   args: {},
