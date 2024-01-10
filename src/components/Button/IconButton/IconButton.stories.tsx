@@ -74,8 +74,13 @@ export const WithIndicatorDisabled = {
     disabled: true,
   },
 };
-export const WithHighlightIndicator = {
+export const WithSuccessIndicator = {
   args: {
-    indicator: "highlight",
+    indicator: "success",
+  },
+};
+export const WithCriticalIndicator = {
+  args: {
+    indicator: "critical",
   },
 };
