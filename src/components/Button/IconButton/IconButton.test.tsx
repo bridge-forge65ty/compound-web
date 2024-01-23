@@ -25,7 +25,8 @@ const {
   Default,
   DefaultDisabled,
   WithIndicator,
-  WithHighlightIndicator,
+  WithSuccessIndicator,
+  WithCriticalIndicator,
   WithIndicatorDisabled,
 } = composeStories(stories);
 
@@ -42,8 +43,12 @@ describe("IconButton", () => {
     const { container } = render(<WithIndicator />);
     expect(container).toMatchSnapshot();
   });
-  it("renders a WithHighlightIndicator IconButton", () => {
-    const { container } = render(<WithHighlightIndicator />);
+  it("renders a WithSuccessIndicator IconButton", () => {
+    const { container } = render(<WithSuccessIndicator />);
+    expect(container).toMatchSnapshot();
+  });
+  it("renders a WithCriticalIndicator IconButton", () => {
+    const { container } = render(<WithCriticalIndicator />);
     expect(container).toMatchSnapshot();
   });
   it("renders a WithIndicatorDisabled IconButton", () => {
